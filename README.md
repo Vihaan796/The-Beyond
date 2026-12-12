@@ -24,6 +24,12 @@ Observable Predictions & Falsifiability
 • Cosmic Horizon Dark Flow: Measuring large-scale coordinated galaxy drift near the observable horizon with Euclid and the Vera C. Rubin Observatory.
 
 Tools & Tech Stack
-
 • Typesetting & Diagrams: LaTeX (amsmath, tcolorbox, tikz) via Overleaf
 • Scientific Computing: Python (numpy, matplotlib, astropy, scipy, sympy) via Google Colab
+
+## Licensing & Copyright
+
+* **Simulations & Code (`simulations/`):** Licensed under the [MIT License](LICENSE).
+* **Research Notes (`notes/`):** Licensed under [CC BY-NC-ND 4.0](notes/LICENSE) — free to read, strictly non-commercial and no modified reproductions.
+* **Theoretical Paper (`paper/`):** [All Rights Reserved](paper/LICENSE) — off-limits for copying or redistribution without permission.
+
