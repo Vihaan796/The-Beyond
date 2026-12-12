@@ -1,1 +1,29 @@
+The Beyond: A Theoretical Cosmology Framework
 
+A theoretical cosmology and astrophysics repository exploring closed-universe geometry (\(\Omega_{\text{Total}} > 1\)), Quintessence-stabilized Einstein–Rosen bridges, and the Big Squish (a cyclic Big Crunch and Planck-scale Big Bounce model).
+
+Repository Structure
+
+• paper/ — Complete LaTeX source code (.tex), custom TikZ diagrams, and compiled PDF of The Beyond.
+• simulations/ — Python & Jupyter/Colab notebooks (numpy, matplotlib, astropy) modeling cosmic scale factor a(t) collapse, Schwarzschild radii, and astronomical calculations.
+• notes/ — Astrophysics research notes, topic checklists, and mathematical reference sheets.
+
+Core Theoretical Pillars
+
+1. Closed Universe Geometry (\(\Omega_{\text{Total}} > 1\))
+	• Models a positively curved, closed spherical universe where total density shifts from active expansion (\(\Omega_m = 0.301, \Omega_\Lambda = 0.700 \implies \Omega_{\text{Total}} = 1.001\)) to gravitational collapse (\(\Omega_m = 1.5, \Omega_\Lambda = 0.2 \implies \Omega_{\text{Total}} = 1.7\)).
+2. The Big Squish (Crunch + Planck Bounce)
+	• Tracks the cosmic scale factor a(t) from 1.0000 down to the Planck scale (10⁻³⁵ m), where a micro-black hole transitions via quantum gravity into a white hole rebound.
+3. Quintessence Wormhole Stabilization
+	• Replaces hypothetical exotic matter with localized, high-density Quintessence dark energy to balance black hole and white hole gravitational forces across an Einstein–Rosen bridge throat.
+
+Observable Predictions & Falsifiability
+
+• Type Ia Supernovae: Tracking deviations in the dark energy equation-of-state parameter (w ≠ -1) to detect the onset of cosmic deceleration.
+• Gravitational Lensing: Searching for double or asymmetric Einstein rings around traversable wormhole candidates using JWST and Euclid.
+• Cosmic Horizon Dark Flow: Measuring large-scale coordinated galaxy drift near the observable horizon with Euclid and the Vera C. Rubin Observatory.
+
+Tools & Tech Stack
+
+• Typesetting & Diagrams: LaTeX (amsmath, tcolorbox, tikz) via Overleaf
+• Scientific Computing: Python (numpy, matplotlib, astropy, scipy, sympy) via Google Colab
