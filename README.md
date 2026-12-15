@@ -4,9 +4,11 @@ A theoretical cosmology and astrophysics repository exploring closed-universe ge
 
 Repository Structure
 
-• paper/ — Complete LaTeX source code (.tex), custom TikZ diagrams, and compiled PDF of The Beyond.
-• simulations/ — Python & Jupyter/Colab notebooks (numpy, matplotlib, astropy) modeling cosmic scale factor a(t) collapse, Schwarzschild radii, and astronomical calculations.
-• notes/ — Astrophysics research notes, topic checklists, and mathematical reference sheets.
+• papers/ — Complete LaTeX source code (.tex), custom TikZ diagrams, and compiled PDF of The Beyond.
+
+• simulations-and-code/ — Python & Jupyter/Colab notebooks (numpy, matplotlib, astropy) modeling cosmic scale factor a(t) collapse, Schwarzschild radii, and astronomical calculations.
+
+• Research-Notes/ — Astrophysics research notes, topic checklists, and mathematical reference sheets.
 
 Core Theoretical Pillars
 
