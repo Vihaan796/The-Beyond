@@ -1,0 +1,21 @@
+{
+  "title": "The Beyond: A Theoretical Cosmology Framework",
+  "description": "A theoretical cosmology and astrophysics repository exploring closed-universe geometry, Quintessence-stabilized Einstein-Rosen bridges, the Big Squish cyclic Big Crunch/Bounce model, and astronomical time utilities.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Agalduty, Vihaan"
+    }
+  ],
+  "keywords": [
+    "cosmology",
+    "astrophysics",
+    "general-relativity",
+    "quantum-gravity",
+    "quintessence",
+    "wormholes",
+    "python",
+    "sagemath"
+  ],
+  "license": "MIT"
+}
