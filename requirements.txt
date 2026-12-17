@@ -1,0 +1,7 @@
+streamlit
+numpy
+matplotlib
+math
+sympy
+astropy
+scipy
