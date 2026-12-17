@@ -1,0 +1,12 @@
+name: the-beyond-astro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - sage
+  - astropy
+  - numpy
+  - scipy
+  - sympy
+  - matplotlib
+  - jupyterlab
