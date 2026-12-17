@@ -1,5 +1,5 @@
 import streamlit as st
-from Year_Month_Week_Day_Calculator import Year_Month_Week_Day_Calculator
+from YMWD_Calculator import YMWD_Calculator
 st.title("YMWD Astronomical & Cosmological Time Engine")
 julian_mode = st.sidebar.checkbox("Julian Date, Modified Julian Date, and J2000")
 sidereal_mode = st.sidebar.checkbox("Sidereal Time (GMST / LST)")
