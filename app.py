@@ -8,6 +8,20 @@ tz_choice, int_weeks, string_days = None, False, False
 year, month, day = None, None, None
 lon_val = 78.4867
 gyr_val, a_max_val, cycle_val = 0.0, 24.8553, 3992.2
+month_dict = {
+    "January":1,
+    "February":2,
+    "March":3,
+    "April":4,
+    "May":5,
+    "June":6,
+    "July":7,
+    "August":8,
+    "September":9,
+    "October":10,
+    "November":11,
+    "December":12
+}
 if not cosmic_mode:
     tz_choice = st.selectbox("Timezone", ["IST", "Astro"])
     int_weeks = st.checkbox("Integer Weeks")
@@ -15,7 +29,8 @@ if not cosmic_mode:
     use_live = st.checkbox("Use Current Live Date", value=True)
     if not use_live:
         year = st.number_input("Year", min_value=1, max_value=9999, value=2026, step=1)
-        month = st.number_input("Month", min_value=1, max_value=12, value=12, step=1)
+        selected_month = st.selectbox("Month", month_dict.keys())
+        month = month_dict[selected_month]
         day = st.number_input("Day", min_value=1, max_value=31, value=17, step=1)
 
 if sidereal_mode:
