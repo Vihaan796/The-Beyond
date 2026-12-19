@@ -36,4 +36,4 @@ Tools & Tech Stack
 modified reproductions.
 * **Theoretical Paper (`paper/`):** [All Rights Reserved](paper/LICENSE) — off-limits for copying or redistribution without permission.
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Vihaan796/The-Beyond/HEAD)
-[![Streamlit App](https://streamlit.io)]((https://ymwd-calculator.streamlit.app/))
+[![Streamlit App](https://shields.io)](https://ymwd-calculator.streamlit.app)
