@@ -34,7 +34,6 @@ Tools & Tech Stack
 * **Simulations & Code (`simulations/`):** Licensed under the [MIT License](LICENSE).
 * **Research Notes (`notes/`):** Licensed under [CC BY-NC-ND 4.0](notes/LICENSE) — free to read, strictly non-commercial and no
 modified reproductions.
-
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Vihaan796/The-Beyond/HEAD)
 * **Theoretical Paper (`paper/`):** [All Rights Reserved](paper/LICENSE) — off-limits for copying or redistribution without permission.
-
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Vihaan796/The-Beyond/HEAD)
+[![Streamlit App](https://streamlit.io)]((https://ymwd-calculator.streamlit.app/))
