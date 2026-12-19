@@ -32,6 +32,9 @@ Tools & Tech Stack
 ## Licensing & Copyright
 
 * **Simulations & Code (`simulations/`):** Licensed under the [MIT License](LICENSE).
-* **Research Notes (`notes/`):** Licensed under [CC BY-NC-ND 4.0](notes/LICENSE) — free to read, strictly non-commercial and no modified reproductions.
+* **Research Notes (`notes/`):** Licensed under [CC BY-NC-ND 4.0](notes/LICENSE) — free to read, strictly non-commercial and no
+modified reproductions.
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Vihaan796/The-Beyond/HEAD)
 * **Theoretical Paper (`paper/`):** [All Rights Reserved](paper/LICENSE) — off-limits for copying or redistribution without permission.
 
