@@ -43,7 +43,7 @@ modified reproductions.
 [![Streamlit App](https://streamlit.io)](https://ymwd-calculator.streamlit.app)
 [![Launch in Deepnote](https://deepnote.com)](https://deepnote.com/workspace/The-Beyond-Lab-fa09c4c1-de01-4754-a6fe-093b245e2446/project/Vihaan-Agaldutys-Untitled-project-063bb53d-dd78-425d-8864-510bf4c0fda5/notebook/
 d85972e9f934476e95d485188a008936)
-[![DOI](https://zenodo.org)]([https://zenodo.org](https://zenodo.org/records/25412953))
+[![DOI](https://zenodo.org)](https://zenodo.org/records/25412953)
 
 
 
