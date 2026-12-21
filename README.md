@@ -35,7 +35,19 @@ Tools & Tech Stack
 * **Research Notes (`notes/`):** Licensed under [CC BY-NC-ND 4.0](notes/LICENSE) — free to read, strictly non-commercial and no
 modified reproductions.
 * **Theoretical Paper (`paper/`):** [All Rights Reserved](paper/LICENSE) — off-limits for copying or redistribution without permission.
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Vihaan796/The-Beyond/HEAD)
-[![Streamlit App](https://shields.io)](https://ymwd-calculator.streamlit.app)
-[![Launch in Deepnote](https://deepnote.com)][(https://deepnote.com/workspace/The-Beyond-Lab-fa09c4c1-de01-4754-a6fe-093b245e2446/project/Vihaan-Agaldutys-Untitled-project-063bb53d-dd78-425d-8864-510bf4c0fda5/notebook/d85972e9f934476e95d485188a008936)
-]
+
+
+
+[![Code & LaTeX Check](https://github.com)](https://github.com/Vihaan796/The-Beyond/blob/main/.github/workflows/check.yaml)
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Vihaan796/The-Beyond/HEAD)
+[![Streamlit App](https://streamlit.io)](https://ymwd-calculator.streamlit.app)
+[![Launch in Deepnote](https://deepnote.com)](https://deepnote.com/workspace/The-Beyond-Lab-fa09c4c1-de01-4754-a6fe-093b245e2446/project/Vihaan-Agaldutys-Untitled-project-063bb53d-dd78-425d-8864-510bf4c0fda5/notebook/
+d85972e9f934476e95d485188a008936)
+[![DOI](https://zenodo.org)]([https://zenodo.org](https://zenodo.org/records/25412953))
+
+
+
+
+
+
+
