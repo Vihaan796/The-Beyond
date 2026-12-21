@@ -21,7 +21,17 @@ jobs:
         with:
           fetch-depth: 2
 
-      # 1. Python & Notebook Check (Syntax Errors & Real Bugs Only)
+      # Check which file types changed in this commit
+      - name: Detect changed files
+        id: changed
+        run: |
+          if git diff --name-only HEAD~1 HEAD | grep -q '\.tex$'; then
+            echo "tex=true" >> $GITHUB_OUTPUT
+          else
+            echo "tex=false" >> $GITHUB_OUTPUT
+          fi
+
+      # 1. Python & Notebook Check (~10 seconds)
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -32,31 +42,31 @@ jobs:
           pip install ruff
           ruff check --select E9,F .
 
-      # 2. JSON Check
+      # 2. JSON & Notebook Structure Check (~1 second)
       - name: Validate JSON files
         run: |
           python -c "
           import glob, json, sys
-          files = glob.glob('**/*.json', recursive=True)
+          files = glob.glob('**/*.json', recursive=True) + glob.glob('**/*.ipynb', recursive=True)
           errors = 0
           for f in files:
               try:
                   with open(f, 'r', encoding='utf-8') as fp:
                       json.load(fp)
               except Exception as e:
-                  print(f'JSON Error in {f}: {e}')
+                  print(f'JSON/Notebook Error in {f}: {e}')
                   errors += 1
           if errors > 0:
               sys.exit(1)
           "
 
-      # 3. Full LaTeX PDF Compilation
+      # 3. Full LaTeX PDF Compilation (ONLY runs if a .tex file was edited)
       - name: Compile LaTeX PDF
         uses: xu-cheng/latex-action@v3
         with:
           root_file: main.tex
           args: -pdf -interaction=nonstopmode -halt-on-error
-        if: hashFiles('**/*.tex') != ''
+        if: steps.changed.outputs.tex == 'true'
 
       # 4. Automatically Undo the Commit if Any Check Failed
       - name: Revert broken commit
