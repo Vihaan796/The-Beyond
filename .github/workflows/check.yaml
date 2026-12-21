@@ -60,13 +60,15 @@ jobs:
               sys.exit(1)
           "
 
-      # 3. Full LaTeX PDF Compilation (ONLY runs if a .tex file was edited)
+      # 3. Full LaTeX PDF Compilation (Auto-detects any .tex file in papers/)
       - name: Compile LaTeX PDF
-        uses: xu-cheng/latex-action@v3
-        with:
-          root_file: main.tex
-          args: -pdf -interaction=nonstopmode -halt-on-error
         if: steps.changed.outputs.tex == 'true'
+        run: |
+          sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science texlive-pictures latexmk
+          for file in papers/*.tex; do
+            echo "Compiling $file..."
+            latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=/tmp/latex_out "$file"
+          done
 
       # 4. Automatically Undo the Commit if Any Check Failed
       - name: Revert broken commit
