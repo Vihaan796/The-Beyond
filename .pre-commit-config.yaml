@@ -1,0 +1,21 @@
+repos:
+  - repo: https://github.com
+    rev: v5.0.0
+    hooks:
+      - id: check-json
+      - id: check-yaml
+      - id: check-ast
+
+  - repo: https://github.com
+    rev: v0.8.0
+    hooks:
+      - id: ruff
+
+  - repo: local
+    hooks:
+      - id: latexmk-compile
+        name: Compile LaTeX to PDF
+        entry: latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=/tmp/latex_check main.tex
+        language: system
+        types: [tex]
+        pass_filenames: false
