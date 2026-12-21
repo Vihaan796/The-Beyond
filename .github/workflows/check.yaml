@@ -60,12 +60,13 @@ jobs:
               sys.exit(1)
           "
 
-      # 3. Full LaTeX PDF Compilation (Auto-detects any .tex file in papers/)
+      # 3. Full LaTeX PDF Compilation (Runs inside papers/ so relative images work)
       - name: Compile LaTeX PDF
         if: steps.changed.outputs.tex == 'true'
         run: |
           sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science texlive-pictures latexmk
-          for file in papers/*.tex; do
+          cd papers
+          for file in *.tex; do
             echo "Compiling $file..."
             latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=/tmp/latex_out "$file"
           done
