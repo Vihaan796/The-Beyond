@@ -1,0 +1,108 @@
+                    Basic Python Functions
+    If 
+    If - Else
+    Def and Return
+    F-strings
+    Variables and Number strings
+    For
+    While
+    Try
+    Except
+    Lists, Dictionaries, Tuples
+    File opening (open, .csv, .txt)
+    Constants
+                    Libraries
+Numpy (np)
+    Np.linspace
+    Np.array
+    Np.arange
+    Np.logspace
+    Np.zeros
+    Np.ones
+    Np.min
+    Np.max
+    Np.mean
+    Np.std
+2D matrices and Np.meshgrid
+Matplotlib.pyplot (ply)
+    Ply.plot
+    Ply.grid
+    Ply.legend
+    Ply.show
+    Ply.xlim 
+    Ply.ylim
+    Ply.title
+    Ply.xlabel
+    Ply.ylabel
+    Ply.scatter
+    Ply.hist
+    Ply.errorbar
+    Ply.xscale 
+    Ply.yscale
+    Ply.axhline
+    Ply.axvline
+    Ply.subplots
+    Ply.figure
+    Ply.savefig
+    Ax = ply.axes
+    ax.plot3D
+Datetime and time
+    Dt.datetime
+    Dt.datetime.now
+    Duration Algebra
+    .strftime
+    time.sleep(seconds)
+    dt.datetime.strptime
+Math (m)
+    M.sqrt
+    M.ceil
+    M.floor
+    M.pi
+    M.e
+    M.inf
+    M.sin
+    M.cos
+    M.tan
+    M.asin
+    M.acos
+    M.radians
+    M.degrees
+    M.log
+    M.log10
+    M.exp
+IPython.display
+    display(Math(r' '))
+    display(Latex(r' '))
+    display(Markdown(' '))
+    display(Image('xxx.png'))
+Astropy
+    Units
+    Constants
+    Cosmology
+    Coordinates
+    Io.fits
+Pandas (pd)
+    Pd.read_csv
+    df[df['mass'] > 10]
+    Pd.head
+    Pd.describe
+    Pd.info
+    df['luminosity'] =
+    df.to_csv('output.csv')
+Scipy
+    Scipy.optimize.fsolve
+    Scipy.optimize.curve_fit
+    Scipy.integrate.solve_ivp
+    Scipy.integrate.quad
+    Scipy.constants 
+Sympy(sp)
+    Sp.solve
+    Sp.diff
+    Sp.symbols
+    Sp.integrate
+    Sp.limit
+    Sp.latex
+
+
+
+
