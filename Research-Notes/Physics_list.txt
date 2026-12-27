@@ -1,5 +1,3 @@
-Units and Measurement
-Speed, Velocity, Acceleration, and Distance-Time Graphs
 Wave
     Frequency
     Wavelength
@@ -8,10 +6,6 @@ Electromagnetic Spectrum
 Reflection & Refraction
 Temperature Scales
 Heat Transfer
-Equations of Motion
-Newton’s Laws of Motion
-Universal Law of Gravitation
-Energy
 Thermodynamics Basics
 Blackbody Radiation Basics
 Wave Mechanics
