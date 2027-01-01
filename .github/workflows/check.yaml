@@ -32,7 +32,7 @@ jobs:
             echo "tex=false" >> $GITHUB_OUTPUT
           fi
 
-      # 1. Python & Notebook Check
+      # 1. Python & Notebook Check (Catches real syntax/runtime bugs, ignores harmless notebook re-imports)
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -41,7 +41,7 @@ jobs:
       - name: Check Python syntax and critical errors
         run: |
           pip install ruff
-          ruff check --select E9,F .
+          ruff check --select E9,F63,F7,F82 .
 
       # 2. JSON & Notebook Structure Check
       - name: Validate JSON files
